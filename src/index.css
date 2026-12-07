@@ -81,7 +81,7 @@
   --brand-deep: oklch(0.225 0.146 265.8); /* #03045E */
   --brand-deep-foreground: oklch(0.931 0.041 211.8); /* #CAF0F8 */
 
-  --bmi-underweight: oklch(0.5 0.17 300);
+  --bmi-underweight: oklch(0.55 0.17 300);
   --bmi-underweight-foreground: oklch(0.985 0 0);
   --bmi-normal: oklch(0.52 0.15 145);
   --bmi-normal-foreground: oklch(0.985 0 0);
@@ -136,6 +136,6 @@
     @apply bg-background text-foreground;
   }
   html {
-    @apply font-sans;
+    @apply font-sans motion-safe:scroll-smooth;
   }
 }
