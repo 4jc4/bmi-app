@@ -1,0 +1,141 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+
+  --font-sans: "Inter Variable", sans-serif;
+  --font-heading: var(--font-sans);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-secondary-foreground: var(--brand-secondary-foreground);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-deep-foreground: var(--brand-deep-foreground);
+
+  --color-bmi-underweight: var(--bmi-underweight);
+  --color-bmi-underweight-foreground: var(--bmi-underweight-foreground);
+  --color-bmi-normal: var(--bmi-normal);
+  --color-bmi-normal-foreground: var(--bmi-normal-foreground);
+  --color-bmi-overweight: var(--bmi-overweight);
+  --color-bmi-overweight-foreground: var(--bmi-overweight-foreground);
+  --color-bmi-obese: var(--bmi-obese);
+  --color-bmi-obese-foreground: var(--bmi-obese-foreground);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  --radius: 0.75rem;
+
+  --background: oklch(0.99 0.003 240);
+  --foreground: oklch(0.23 0.1 265);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.23 0.1 265);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.23 0.1 265);
+  --primary: oklch(0.5 0.13 243); /* #0077B6 escurecido para contraste */
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.931 0.041 211.8); /* #CAF0F8 */
+  --secondary-foreground: oklch(0.225 0.146 265.8); /* #03045E */
+  --muted: oklch(0.96 0.02 225);
+  --muted-foreground: oklch(0.5 0.06 250);
+  --accent: oklch(0.931 0.041 211.8);
+  --accent-foreground: oklch(0.225 0.146 265.8);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.9 0.03 220);
+  --input: oklch(0.65 0.05 240);
+  --ring: oklch(0.5 0.13 243);
+
+  --brand-secondary: oklch(0.711 0.129 219); /* #00B4D8, só como fundo */
+  --brand-secondary-foreground: oklch(0.225 0.146 265.8);
+  --brand-deep: oklch(0.225 0.146 265.8); /* #03045E */
+  --brand-deep-foreground: oklch(0.931 0.041 211.8); /* #CAF0F8 */
+
+  --bmi-underweight: oklch(0.5 0.17 300);
+  --bmi-underweight-foreground: oklch(0.985 0 0);
+  --bmi-normal: oklch(0.52 0.15 145);
+  --bmi-normal-foreground: oklch(0.985 0 0);
+  --bmi-overweight: oklch(0.77 0.15 75);
+  --bmi-overweight-foreground: oklch(0.28 0.09 70);
+  --bmi-obese: oklch(0.56 0.245 27.3);
+  --bmi-obese-foreground: oklch(0.985 0 0);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: oklch(0.16 0.04 265);
+  --foreground: oklch(0.95 0.02 220);
+  --card: oklch(0.21 0.045 265);
+  --card-foreground: oklch(0.95 0.02 220);
+  --popover: oklch(0.25 0.05 265);
+  --popover-foreground: oklch(0.95 0.02 220);
+  --primary: oklch(0.711 0.129 219); /* #00B4D8 */
+  --primary-foreground: oklch(0.18 0.06 265);
+  --secondary: oklch(0.28 0.05 265);
+  --secondary-foreground: oklch(0.95 0.02 220);
+  --muted: oklch(0.28 0.04 265);
+  --muted-foreground: oklch(0.76 0.03 240);
+  --accent: oklch(0.3 0.06 262);
+  --accent-foreground: oklch(0.95 0.02 220);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(0.55 0.05 250);
+  --ring: oklch(0.711 0.129 219);
+
+  --brand-secondary: oklch(0.86 0.081 210.7); /* #90E0EF */
+  --brand-secondary-foreground: oklch(0.18 0.06 265);
+  --brand-deep: oklch(0.3 0.1 265);
+  --brand-deep-foreground: oklch(0.95 0.02 220);
+
+  --bmi-underweight: oklch(0.75 0.12 300);
+  --bmi-underweight-foreground: oklch(0.18 0.05 300);
+  --bmi-normal: oklch(0.75 0.15 145);
+  --bmi-normal-foreground: oklch(0.18 0.05 145);
+  --bmi-overweight: oklch(0.8 0.14 75);
+  --bmi-overweight-foreground: oklch(0.2 0.06 70);
+  --bmi-obese: oklch(0.72 0.17 25);
+  --bmi-obese-foreground: oklch(0.18 0.05 25);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
