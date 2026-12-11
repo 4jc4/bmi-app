@@ -39,14 +39,14 @@ export function Header() {
           width="44"
           height="44"
           rx="12"
-          className="fill-brand-deep dark:fill-primary"
+          className="fill-brand-950 dark:fill-brand-500"
         />
         <path
           d="M10 29A12 12 0 0 1 34 29"
           fill="none"
           strokeWidth="4"
           strokeLinecap="round"
-          className="stroke-brand-secondary dark:stroke-brand-deep"
+          className="stroke-brand-500 dark:stroke-brand-900"
         />
         <line
           x1="22"
@@ -55,18 +55,18 @@ export function Header() {
           y2="19.5"
           strokeWidth="3"
           strokeLinecap="round"
-          className="stroke-brand-deep-foreground dark:stroke-brand-deep"
+          className="stroke-brand-100 dark:stroke-brand-900"
         />
         <circle
           cx="22"
           cy="29"
           r="3"
-          className="fill-brand-deep-foreground dark:fill-brand-deep"
+          className="fill-brand-100 dark:fill-brand-900"
         />
       </svg>
 
       <h1 className="text-4xl font-black tracking-tighter text-foreground">
-        IMC<span className="text-brand-secondary">.</span>
+        IMC<span className="text-brand-500 dark:text-brand-300">.</span>
         <span className="text-primary">fit</span>
       </h1>
 

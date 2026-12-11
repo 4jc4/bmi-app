@@ -31,7 +31,6 @@
       "tailwindDirectives": true
     }
   },
-
   "overrides": [
     {
       "includes": ["src/components/ui/label.tsx"],
@@ -44,7 +43,6 @@
       }
     }
   ],
-
   "assist": {
     "enabled": true,
     "actions": {

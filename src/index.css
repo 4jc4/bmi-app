@@ -5,11 +5,22 @@
 
 @custom-variant dark (&:is(.dark *));
 
-@theme inline {
+/* 1. Marca: a paleta de onde sai todo o design */
+@theme static {
   --color-*: initial;
-  --color-white: #fff;
-  --color-black: #000;
+  --color-white: oklch(1 0 0);
+  --color-black: oklch(0 0 0);
 
+  --color-brand-100: oklch(0.931 0.041 211.8); /* #CAF0F8 */
+  --color-brand-300: oklch(0.86 0.081 210.7); /* #90E0EF */
+  --color-brand-500: oklch(0.711 0.129 219); /* #00B4D8 */
+  --color-brand-700: oklch(0.546 0.131 242.7); /* #0077B6 */
+  --color-brand-900: oklch(0.3 0.1 265); /* criado para o painel no dark mode */
+  --color-brand-950: oklch(0.225 0.146 265.8); /* #03045E */
+}
+
+/* 2. Ponte entre os tokens semânticos e as classes do Tailwind */
+@theme inline {
   --font-sans: "Inter Variable", sans-serif;
   --font-heading: var(--font-sans);
 
@@ -32,11 +43,6 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --color-brand-secondary: var(--brand-secondary);
-  --color-brand-secondary-foreground: var(--brand-secondary-foreground);
-  --color-brand-deep: var(--brand-deep);
-  --color-brand-deep-foreground: var(--brand-deep-foreground);
-
   --color-bmi-underweight: var(--bmi-underweight);
   --color-bmi-underweight-foreground: var(--bmi-underweight-foreground);
   --color-bmi-normal: var(--bmi-normal);
@@ -53,6 +59,7 @@
   --radius-2xl: calc(var(--radius) * 1.8);
 }
 
+/* 3. Tokens semânticos: apontam para a marca */
 :root {
   color-scheme: light;
   --radius: 0.75rem;
@@ -63,23 +70,18 @@
   --card-foreground: oklch(0.23 0.1 265);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.23 0.1 265);
-  --primary: oklch(0.5 0.13 243); /* #0077B6 escurecido para contraste */
+  --primary: var(--color-brand-700);
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.931 0.041 211.8); /* #CAF0F8 */
-  --secondary-foreground: oklch(0.225 0.146 265.8); /* #03045E */
+  --secondary: var(--color-brand-100);
+  --secondary-foreground: var(--color-brand-950);
   --muted: oklch(0.96 0.02 225);
   --muted-foreground: oklch(0.5 0.06 250);
-  --accent: oklch(0.931 0.041 211.8);
-  --accent-foreground: oklch(0.225 0.146 265.8);
+  --accent: var(--color-brand-100);
+  --accent-foreground: var(--color-brand-950);
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.9 0.03 220);
   --input: oklch(0.65 0.05 240);
-  --ring: oklch(0.5 0.13 243);
-
-  --brand-secondary: oklch(0.711 0.129 219); /* #00B4D8, só como fundo */
-  --brand-secondary-foreground: oklch(0.225 0.146 265.8);
-  --brand-deep: oklch(0.225 0.146 265.8); /* #03045E */
-  --brand-deep-foreground: oklch(0.931 0.041 211.8); /* #CAF0F8 */
+  --ring: var(--color-brand-700);
 
   --bmi-underweight: oklch(0.55 0.17 300);
   --bmi-underweight-foreground: oklch(0.985 0 0);
@@ -100,7 +102,7 @@
   --card-foreground: oklch(0.95 0.02 220);
   --popover: oklch(0.25 0.05 265);
   --popover-foreground: oklch(0.95 0.02 220);
-  --primary: oklch(0.711 0.129 219); /* #00B4D8 */
+  --primary: var(--color-brand-500);
   --primary-foreground: oklch(0.18 0.06 265);
   --secondary: oklch(0.28 0.05 265);
   --secondary-foreground: oklch(0.95 0.02 220);
@@ -111,12 +113,7 @@
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 12%);
   --input: oklch(0.55 0.05 250);
-  --ring: oklch(0.711 0.129 219);
-
-  --brand-secondary: oklch(0.86 0.081 210.7); /* #90E0EF */
-  --brand-secondary-foreground: oklch(0.18 0.06 265);
-  --brand-deep: oklch(0.3 0.1 265);
-  --brand-deep-foreground: oklch(0.95 0.02 220);
+  --ring: var(--color-brand-500);
 
   --bmi-underweight: oklch(0.75 0.12 300);
   --bmi-underweight-foreground: oklch(0.18 0.05 300);

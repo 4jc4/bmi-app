@@ -39,7 +39,7 @@ export function BmiResult({ weight, height }: BmiFormData) {
   return (
     <section
       role="status"
-      className="space-y-4 rounded-xl bg-brand-deep p-6 text-brand-deep-foreground"
+      className="space-y-4 rounded-xl bg-brand-950 p-6 text-brand-100 dark:bg-brand-900"
     >
       <p className="text-sm">Seu IMC</p>
 
@@ -65,7 +65,7 @@ export function BmiResult({ weight, height }: BmiFormData) {
           <div className="w-[40%] bg-bmi-obese" />
         </div>
         <div
-          className="absolute top-0 h-5 w-1 -translate-x-1/2 rounded-full bg-brand-deep-foreground"
+          className="absolute top-0 h-5 w-1 -translate-x-1/2 rounded-full bg-brand-100"
           style={{ left: `${getMarkerPosition(bmi)}%` }}
         />
       </div>
